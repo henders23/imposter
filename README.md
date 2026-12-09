@@ -2,7 +2,7 @@
 
 A writing game for small groups of international foundation students. Everyone writes the opening of an academic text about the same concept, against the clock. The student texts are mixed with real published texts, and players guess which texts were published and which classmate wrote the others.
 
-The game is built on a few learning principles: a short, timed task with one clear goal; peer reading that makes expert writing visible; points for sounding like an insider rather than for "correctness"; and a reviewer that quotes the words that mattered without ever rewriting a student's text.
+The game is built on a few learning principles: a short, timed task with one clear goal; peer reading that makes expert writing visible; points for sounding like an insider rather than for "correctness"; and a closing discussion where students work out for themselves which words sounded expert. No AI is involved: the students are the judges.
 
 ## How a round works
 
@@ -12,9 +12,9 @@ The game is built on a few learning principles: a short, timed task with one cle
 4. **Write.** Everyone gets the same task and a fact sheet with exactly two sources, and writes 40 to 70 words before the timer ends.
 5. **Guess.** The line-up mixes the student texts with the same number of published texts (at least two). Players tag each text as *Published* or with the classmate they think wrote it.
 6. **Reveal.** Authors, everyone's tags and the round's scores: 1 point per correct tag, 2 points for each classmate who thought your text was published.
-7. **Debrief.** The reviewer quotes the words in each student text that sounded expert or gave it away.
+7. **Talk.** Three discussion prompts about what gave each text away, then the host starts the next round.
 
-Students need no accounts. Rooms live in the server's memory and are cleared after three idle hours.
+Students need no accounts, and the game needs no API keys. Rooms live in the server's memory and are cleared after three idle hours.
 
 ## Run it locally
 
@@ -22,22 +22,20 @@ Requires Node 20 or later.
 
 ```
 npm install
-cp .env.example .env    # add your ANTHROPIC_API_KEY
 npm start               # http://localhost:3000
 npm test
 ```
 
-Without an API key the game still works; the reviewer's notes are switched off. To try a game alone, open the site in several browser windows (use private windows, because each window remembers its player).
+To try a game alone, open the site in several browser windows (use private windows, because each window remembers its player).
 
 ## Deploy on Render
 
 1. In Render, choose **New > Blueprint** and connect this repository. `render.yaml` sets up one web service.
-2. Set `ANTHROPIC_API_KEY` when Render asks for it.
-3. Share the service's URL with your class.
+2. Share the service's URL with your class.
 
 The free plan sleeps after 15 minutes without visits and takes about a minute to wake, so open the site a few minutes before class. Rooms are lost when the service restarts or sleeps, so a paid instance is better for regular use. WebSockets work on all plans.
 
-Optional settings: `IMPOSTER_MODEL` (default `claude-opus-5-5`), `IMPOSTER_CONTENT` (another content folder).
+Optional setting: `IMPOSTER_CONTENT` (another content folder).
 
 ## Content
 
@@ -65,6 +63,5 @@ Optional settings: `IMPOSTER_MODEL` (default `claude-opus-5-5`), `IMPOSTER_CONTE
 
 - `server.js`: static files, `/api/subjects`, and the WebSocket game protocol at `/ws`.
 - `lib/game.js`: the game rules for one room (no sockets or timers, so it is easy to test).
-- `lib/reviewer.js`: the one Claude call per round, made at the reveal. It only keeps notes whose quotes appear word for word in the student's text, and it ignores language errors typical of students writing in an additional language.
 - `lib/content.js`: loads the subject files.
 - `public/`: the browser app (plain HTML, CSS and JavaScript).

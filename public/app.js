@@ -6,7 +6,6 @@ const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "
 const words = (t) => (String(t || "").trim().match(/\S+/g) || []).length;
 const SAVE = "imposter-session";
 const LEVELS = { 1: "Level 1: foundations", 2: "Level 2: core ideas", 3: "Level 3: building blocks", 4: "Level 4: applying the law", 5: "Level 5: advanced" };
-const CATS = { certainty: "Certainty", reporting: "Reporting sources", citation: "Citing", voice: "Voice", register: "Register", precision: "Precision", flow: "Flow" };
 
 let ws = null;
 let state = null;
@@ -88,7 +87,6 @@ function render() {
   if (p === "writing") return full ? writing() : writingUpdate();
   if (p === "guessing") return guessing();
   if (p === "reveal") return reveal();
-  if (p === "debrief") return debrief();
 }
 
 function intro() {
@@ -103,7 +101,7 @@ function intro() {
         <li><b>Write.</b> Everyone gets the same two sources and writes a short text before the timer ends.</li>
         <li><b>Guess.</b> Read the line-up. For each text, decide: published by an expert, or written by a classmate? Which one?</li>
         <li><b>Reveal.</b> See who wrote what. You score a point for every correct guess, and two points each time a classmate thinks your text was published.</li>
-        <li><b>Learn.</b> A reviewer shows the words that made each text sound like an expert, or gave it away.</li>
+        <li><b>Talk.</b> Look back at the line-up together. Which words made a text sound like an expert? Which words gave it away?</li>
       </ol>
       <button class="go" id="play">Let's play</button>
     </div>
@@ -281,23 +279,13 @@ function reveal() {
   app.innerHTML = `<section class="band wrap"><h2>The reveal</h2><p class="muted">Every text shows who really wrote it and how each player guessed.</p></section>
   <section class="band wall"><div class="wrap grid">${revealCards()}</div></section>
   <section class="band wrap"><div class="split"><div class="card"><h3>This round</h3>${scoresHtml()}<p class="small muted">1 point for each right guess. 2 points each time a classmate thought your text was published.</p></div>
-  <div class="stack">${host ? `<button class="go" id="deb">Show the reviewer's notes</button>` : `<p class="muted">The host will open the reviewer's notes.</p>`}<p class="small muted">${state.review?.status === "pending" ? "The reviewer is reading the student texts…" : state.review?.status === "ready" ? "The reviewer's notes are ready." : esc(state.review?.reason || "")}</p></div></div></section>`;
-  if (host) document.getElementById("deb").onclick = () => send({ t: "debrief" });
-}
-
-function debrief() {
-  const host = state.you?.isHost;
-  const students = state.lineup.filter((e) => e.kind === "student");
-  const r = state.review || {};
-  app.innerHTML = `<section class="band wrap"><div class="split"><div class="stack">
-    <h2>What gave each text away</h2>
-    <p class="muted">The reviewer read the student texts and quotes the words that mattered most.</p>
-    ${r.status === "pending" ? `<p class="think">The reviewer is still reading</p>` : ""}
-    ${r.status === "unavailable" ? `<p class="muted">${esc(r.reason || "The reviewer's notes aren't available.")}</p>` : ""}
-    ${students.map((e) => { const a = pname(e.authorId); const rv = r.texts?.[e.id]; return `<div class="card"><h3><span class="dot" style="background:${esc(a?.color)}"></span>${esc(a?.name)}${e.mine ? " (you)" : ""}</h3><p style="font-family:'Source Serif 4',serif">${esc(e.text)}</p>${rv ? `<p><i>${esc(rv.verdict)}</i></p>${rv.tells.map((t) => `<div class="tell ${t.kind === "insider" ? "in" : ""}"><span class="small muted">${t.kind === "insider" ? "Sounds like an expert" : "Gave it away"} · ${esc(CATS[t.category] || t.category)}</span><br><q>${esc(t.quote)}</q> ${esc(t.note)}</div>`).join("")}` : ""}</div>`; }).join("")}
-  </div><div class="stack">
-    <div class="card"><h3>This round</h3>${scoresHtml()}</div>
-    <div class="card stack"><h3>Before the next round</h3><p>Pick one note from your own text. In the next round, try to use what it taught you without being told.</p>${host ? `<button class="go" id="next">Next round</button>` : `<p class="muted small">The host starts the next round.</p>`}</div>
+  <div class="card stack"><h3>Talk about it</h3>
+    <ol class="steps">
+      <li>Which student text fooled the most people? Find two phrases that made it sound published.</li>
+      <li>Pick one published text. Which words would you never have thought to use?</li>
+      <li>Look at your own text. What one change would make it harder to spot next time?</li>
+    </ol>
+    ${host ? `<button class="go" id="next">Next round</button>` : `<p class="muted small">The host starts the next round.</p>`}
   </div></div></section>`;
   if (host) document.getElementById("next").onclick = () => send({ t: "next" });
 }

@@ -1,23 +1,12 @@
 import { createServer } from "node:http";
 import { readFile } from "node:fs/promises";
-import { readFileSync, existsSync } from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { WebSocketServer } from "ws";
 import { Game, makeCode } from "./lib/game.js";
-import { review, reviewerAvailable } from "./lib/reviewer.js";
 import { loadSubjects } from "./lib/content.js";
 
 const here = path.dirname(fileURLToPath(import.meta.url));
-
-// Load .env if present (no dependency needed).
-const envFile = path.join(here, ".env");
-if (existsSync(envFile)) {
-  for (const line of readFileSync(envFile, "utf8").split("\n")) {
-    const m = line.match(/^\s*([A-Z_][A-Z0-9_]*)\s*=\s*(.*)\s*$/);
-    if (m && !process.env[m[1]]) process.env[m[1]] = m[2].replace(/^["']|["']$/g, "");
-  }
-}
 
 const PORT = Number(process.env.PORT) || 3000;
 const SUBJECTS = loadSubjects(process.env.IMPOSTER_CONTENT || path.join(here, "content"));
@@ -29,7 +18,7 @@ const server = createServer(async (req, res) => {
   const url = new URL(req.url, "http://x");
   if (url.pathname === "/api/health") {
     res.writeHead(200, { "content-type": "application/json" });
-    return res.end(JSON.stringify({ ok: true, rooms: rooms.size, reviewer: reviewerAvailable() }));
+    return res.end(JSON.stringify({ ok: true, rooms: rooms.size }));
   }
   if (url.pathname === "/api/subjects") {
     res.writeHead(200, { "content-type": "application/json" });
@@ -64,23 +53,9 @@ function broadcast(code) {
   for (const [ws, pid] of room.sockets) send(ws, { t: "state", state: room.game.view(pid) });
 }
 
-async function runReview(code) {
-  const room = rooms.get(code);
-  if (!room) return;
-  const g = room.game;
-  const round = g.round;
-  const task = g.concept.task || g.subject.task.replace("{concept}", g.concept.title);
-  const result = await review({ subjectName: g.subject.name, concept: g.concept.title, task, lineup: g.lineup });
-  if (rooms.get(code)?.game === g && g.round === round) {
-    g.setReview(result);
-    broadcast(code);
-  }
-}
-
 function afterChange(code, before) {
   const room = rooms.get(code);
   if (!room) return;
-  if (before !== "reveal" && room.game.phase === "reveal") runReview(code);
   broadcast(code);
 }
 
@@ -146,7 +121,6 @@ wss.on("connection", (ws) => {
         case "submit": g.submit(pid, msg.text); break;
         case "tag": g.tag(pid, msg.entryId, msg.value); break;
         case "lock": g.lock(pid); break;
-        case "debrief": g.showDebrief(pid); break;
         case "next": g.nextRound(pid); break;
         case "leave":
           g.removePlayer(pid);
@@ -185,5 +159,4 @@ setInterval(() => {
 
 server.listen(PORT, () => {
   console.log(`Imposter is running at http://localhost:${PORT}`);
-  if (!reviewerAvailable()) console.log("No ANTHROPIC_API_KEY set: the game works, but the reviewer's notes are switched off.");
 });

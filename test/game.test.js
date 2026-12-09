@@ -2,7 +2,6 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import { Game, makeCode } from "../lib/game.js";
 import { loadSubjects } from "../lib/content.js";
-import { cleanReview } from "../lib/reviewer.js";
 
 const pub = (n) => Array.from({ length: n }, (_, i) => ({ text: `Published text ${i} `.repeat(6), cite: `Author ${i} (2020)`, url: "https://example.org", licence: "CC BY 4.0" }));
 const subject = () => ({
@@ -104,7 +103,6 @@ test("the chooser rotates before anyone chooses twice", () => {
     g.choose(g.chooserId, "a");
     ps.forEach((p) => g.submit(p.id, TEXT));
     ps.forEach((p) => g.lock(p.id));
-    g.showDebrief(g.hostId);
     g.nextRound(g.hostId);
   }
   assert.equal(seen.size, 3);
@@ -126,13 +124,4 @@ test("law content: 30 concepts, levels in order, exactly two sources each", () =
     assert.equal(c.sources.length, 2, c.id);
     for (const p of c.published) assert.ok(p.text && p.cite && p.url && p.licence, c.id);
   }
-});
-
-test("reviewer keeps only tells quoted from the student's own text", () => {
-  const students = [{ entryId: "e1", label: "3", text: "It is widely argued that the rule of law matters." }];
-  const out = cleanReview({ texts: [{ label: 3, verdict: "ok", tells: [
-    { kind: "insider", category: "reporting", quote: "It is widely argued", note: "good" },
-    { kind: "outsider", category: "voice", quote: "not in the text", note: "made up" },
-  ] }] }, students);
-  assert.equal(out.e1.tells.length, 1);
 });
