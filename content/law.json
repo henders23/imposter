@@ -1,0 +1,853 @@
+{
+ "id": "law",
+ "name": "Law",
+ "wordRange": [
+  40,
+  70
+ ],
+ "task": "Write the opening two or three sentences of an academic text about {concept}. Use both sources and refer to them by name.",
+ "concepts": [
+  {
+   "id": "rule-of-law",
+   "level": 1,
+   "title": "The rule of law",
+   "gloss": "Everyone, including the government, must obey the law.",
+   "sources": [
+    {
+     "name": "Dicey (1885)",
+     "text": "A. V. Dicey, Introduction to the Study of the Law of the Constitution: no one is above the law, and everyone is subject to the ordinary courts."
+    },
+    {
+     "name": "Bingham (2010)",
+     "text": "Tom Bingham, The Rule of Law: all people and authorities should be bound by laws that are made public, apply to the future, and are applied by the courts."
+    }
+   ],
+   "published": [
+    {
+     "text": "The rule of law is one of the key concepts in the 21st century. The idea of the rule of law exists to the extent that there are reflections on the state and law, and a relationship between these two concepts.",
+     "cite": "Nurkić, B. & Hasanović, F. (2022) Anali Pravnog Fakulteta u Beogradu",
+     "url": "https://doi.org/10.51204/Anali_PFBU_22307A",
+     "licence": "CC BY"
+    },
+    {
+     "text": "In recent years, both domestic and international courts have become increasingly deferential to the executive in cases that concern matters of national security. This trend has resulted in rule of law backsliding and the inadequate and ineffective protection of the human rights of individuals.",
+     "cite": "van Ark, R. & Gherbaoui, T. (2024) Utrecht Law Review",
+     "url": "https://doi.org/10.36633/ulr.1081",
+     "licence": "CC BY"
+    },
+    {
+     "text": "Principle of legality and legal certainty, as key notions even of the thinnest concept of rule of law, are largely endangered in our times by widening of judicial discretion range. That trend is more and more at hand in European states as well, due to convergence of common law and civil law legal systems.",
+     "cite": "Avramović, D. (2012) Zbornik Radova: Pravni Fakultet u Novom Sadu",
+     "url": "https://doi.org/10.5937/zrpfns46-2084",
+     "licence": "CC BY"
+    }
+   ]
+  },
+  {
+   "id": "separation-of-powers",
+   "level": 1,
+   "title": "The separation of powers",
+   "gloss": "Making laws, running the country and judging cases are kept apart.",
+   "sources": [
+    {
+     "name": "Montesquieu (1748)",
+     "text": "The Spirit of the Laws: liberty is at risk if the same person or body makes the laws, carries them out and judges disputes."
+    },
+    {
+     "name": "Constitutional Reform Act 2005",
+     "text": "This UK Act created a Supreme Court separate from the House of Lords. The Court opened in 2009."
+    }
+   ],
+   "published": [
+    {
+     "text": "In some democracies judiciaries have developed the political question doctrine to jurisprudentially resolve political questions and define their relationship with other branches of government. This doctrine is a function of the principle of the separation of powers and provides that there are certain questions of constitutional law that are constitutionally committed to the elected branches of government for resolution.",
+     "cite": "Mhango, M. O. (2014) Potchefstroom Electronic Law Journal",
+     "url": "https://doi.org/10.4314/pelj.v17i6.13",
+     "licence": "CC BY"
+    },
+    {
+     "text": "Efforts to build a regional human rights mechanism in Asia are being renewed. Separation of powers adjudication will be inevitable if the right of access to court is included in the new mechanism. This is significant since the potential for separation of powers cases involving human rights issues in Asia is high.",
+     "cite": "Lee, S. (2021) Indonesian Comparative Law Review",
+     "url": "https://doi.org/10.18196/iclr.v3i2.12037",
+     "licence": "CC BY"
+    },
+    {
+     "text": "The worldwide pandemic caused by the coronavirus has disturbed the pure conception of the separation of powers. States forced by the newly established situation, declared a state of emergency, thus the Republic of North Macedonia was not an exception.",
+     "cite": "Stefanovska, V. (2021) Journal of Liberty and International Affairs",
+     "url": "https://doi.org/10.47305/JLIA2163052s",
+     "licence": "CC BY"
+    },
+    {
+     "text": "The previous Westminster criminal justice system entailed a different kind of separation of powers insofar as it concerns the role of state prosecutors. In the Westminster system prosecutors are part of the executive branch, whereas they were a split-off from the judiciary in constitutional states and function like a de facto second organ of the third branch of state power.",
+     "cite": "Wolf, L. (2011) Potchefstroom Electronic Law Journal",
+     "url": "http://v-drpl-lnx1.nwu.ac.za/webfm_send/26570",
+     "licence": "CC BY"
+    }
+   ]
+  },
+  {
+   "id": "judicial-precedent",
+   "level": 1,
+   "title": "Judicial precedent",
+   "gloss": "Courts follow earlier decisions of higher courts.",
+   "sources": [
+    {
+     "name": "Stare decisis",
+     "text": "Lower courts are bound by the reasoning (the ratio decidendi) of higher courts in earlier cases with similar facts."
+    },
+    {
+     "name": "Practice Statement (1966)",
+     "text": "The House of Lords announced that it could depart from its own earlier decisions 'when it appears right to do so'."
+    }
+   ],
+   "published": [
+    {
+     "text": "The principle of stare decisis in United States courts appears in two aspects – the courts of lower jurisdiction are bound by the rulings issued by the courts of higher jurisdictions and as a horizontal binding of the Supreme Court by its own rulings.",
+     "cite": "Segall, E. J. (2018) Studia Iuridica Lublinensia",
+     "url": "https://doi.org/10.17951/sil.2018.27.1.75",
+     "licence": "CC BY"
+    },
+    {
+     "text": "It is worth mentioning that the German legal system is based on the codified law. This system lacks in stare decisis and precedents in general, which – in principle – does not raise doubts. The role of precedent in the decisional process is relative and dependent on the question as to whether the case may be resolved pursuant to a legal act.",
+     "cite": "Stainer, P. & König, D. (2018) Studia Iuridica Lublinensia",
+     "url": "https://doi.org/10.17951/sil.2018.27.1.121",
+     "licence": "CC BY"
+    },
+    {
+     "text": "The article discusses the role of precedents in the German judicial practice. In the European continental tradition, law enactment is within the legislature, whereas the role of the judiciary is to enforce law. In the continental system, precedent does not constitute a source of law sensu stricto, that is, a formal source of law.",
+     "cite": "Oppermann, B. H. (2018) Studia Iuridica Lublinensia",
+     "url": "https://doi.org/10.17951/sil.2018.27.1.107",
+     "licence": "CC BY"
+    }
+   ]
+  },
+  {
+   "id": "primary-secondary-legislation",
+   "level": 1,
+   "title": "Primary and secondary legislation",
+   "gloss": "Acts of Parliament, and rules made under their authority.",
+   "sources": [
+    {
+     "name": "Acts of Parliament",
+     "text": "Primary legislation is made by Parliament itself and is the highest form of law in the UK."
+    },
+    {
+     "name": "Statutory instruments",
+     "text": "Secondary (delegated) legislation is made by ministers or other bodies using powers given to them by an Act of Parliament."
+    }
+   ],
+   "published": []
+  },
+  {
+   "id": "presumption-of-innocence",
+   "level": 1,
+   "title": "The presumption of innocence",
+   "gloss": "A person accused of a crime is treated as innocent until proved guilty.",
+   "sources": [
+    {
+     "name": "Woolmington v DPP [1935]",
+     "text": "The House of Lords called it the 'golden thread' of English criminal law that the prosecution must prove the defendant's guilt."
+    },
+    {
+     "name": "Article 6(2) ECHR",
+     "text": "Everyone charged with a criminal offence shall be presumed innocent until proved guilty according to law."
+    }
+   ],
+   "published": [
+    {
+     "text": "The principle of presumption of innocence is regarded as an international standard for fair trial, and it is universally reflected in the criminal procedural laws of different countries. However, the adoption of this principle faces challenges within the context of transitional criminal justice models, particularly in ensuring consistency between the principle’s content and the political-legal, historical, and cultural conditions of each nation.",
+     "cite": "Hung, D. T. (2026) Cogent Social Sciences",
+     "url": "https://doi.org/10.1080/23311886.2026.2665011",
+     "licence": "CC BY"
+    },
+    {
+     "text": "The Court of Jury in Brazil judges intentional crimes against life, with the popular participation of jurors. It must balance the sovereignty of verdicts and the presumption of innocence, ensuring a fair trial. The sovereignty of verdicts, though essential, can be influenced by extrajudicial factors.",
+     "cite": "Santa Cecília, A. P. M. (2025) Boletim IBCCRIM",
+     "url": "https://doi.org/10.5281/zenodo.15047167",
+     "licence": "CC BY"
+    },
+    {
+     "text": "Press conferences involving suspects are frequently justified as mechanisms for ensuring accountability within law enforcement. However, these press conferences pose significant risks to the presumption of innocence and may lead to violations of human rights.",
+     "cite": "Ilyas, A. & Sudirman, M. (2025) Al-Adl",
+     "url": "https://doi.org/10.31602/al-adl.v17i2.19219",
+     "licence": "CC BY"
+    }
+   ]
+  },
+  {
+   "id": "standard-of-proof",
+   "level": 2,
+   "title": "The standard of proof",
+   "gloss": "How sure a court must be before it decides.",
+   "sources": [
+    {
+     "name": "Criminal cases",
+     "text": "The prosecution must prove guilt beyond reasonable doubt, so that the jury is sure."
+    },
+    {
+     "name": "Re B (Children) [2008]",
+     "text": "In civil cases there is one standard: the balance of probabilities, meaning more probable than not."
+    }
+   ],
+   "published": [
+    {
+     "text": "The practice of Georgia’s general courts in applying a ‘beyond reasonable doubt’ standard being necessary for convicting a defendant is inconsistent. Whereas until recently, at least two direct pieces of evidence were required to convict a person, in its recent decisions, the Supreme Court of Georgia has changed this approach to some extent, allowing guilty verdicts to be based on indirect evidence as well.",
+     "cite": "Chikadze, M. & Jojua, I. (2023) Journal of Constitutional Law",
+     "url": "https://constcourt.ge/files/9/7)%20Mariam%20Chikadze,%20Irakli%20Jojua%20ENG.pdf",
+     "licence": "CC BY"
+    }
+   ]
+  },
+  {
+   "id": "offer-and-acceptance",
+   "level": 2,
+   "title": "Offer and acceptance",
+   "gloss": "How a contract is formed.",
+   "sources": [
+    {
+     "name": "Carlill v Carbolic Smoke Ball Co [1893]",
+     "text": "An advertisement promising £100 to anyone who caught flu after using the product was a unilateral offer, accepted by doing what it asked."
+    },
+    {
+     "name": "Fisher v Bell [1961]",
+     "text": "Goods displayed in a shop window are an invitation to treat, not an offer."
+    }
+   ],
+   "published": [
+    {
+     "text": "Automated software applications are widely used today in the process of forming electronic contracts. Applying traditional contract theory may challenge the ability of automated computer applications to bind users, particularly regarding their participation in the contract formation process and their legal capacity to conclude such contracts.",
+     "cite": "Qutieshat, E. (2021) Jordan Journal of Applied Science – Humanities",
+     "url": "https://doi.org/10.35192/jjoas-h.v27i1.6",
+     "licence": "CC BY"
+    }
+   ]
+  },
+  {
+   "id": "consideration",
+   "level": 2,
+   "title": "Consideration",
+   "gloss": "Each side must give something of value for a promise to be binding.",
+   "sources": [
+    {
+     "name": "Currie v Misa (1875)",
+     "text": "Consideration is some benefit to one party, or some loss or detriment to the other."
+    },
+    {
+     "name": "Chappell & Co v Nestlé [1960]",
+     "text": "Consideration must be sufficient but need not be adequate: even chocolate wrappers can count."
+    }
+   ],
+   "published": []
+  },
+  {
+   "id": "intention-to-create-legal-relations",
+   "level": 2,
+   "title": "Intention to create legal relations",
+   "gloss": "Whether the parties meant their agreement to be legally binding.",
+   "sources": [
+    {
+     "name": "Balfour v Balfour [1919]",
+     "text": "Agreements between husband and wife are presumed not to be intended as legally binding."
+    },
+    {
+     "name": "Edwards v Skyways [1964]",
+     "text": "In commercial agreements, the parties are presumed to intend legal relations, and this is hard to rebut."
+    }
+   ],
+   "published": []
+  },
+  {
+   "id": "duty-of-care",
+   "level": 2,
+   "title": "Duty of care in negligence",
+   "gloss": "When the law says one person must take care not to harm another.",
+   "sources": [
+    {
+     "name": "Donoghue v Stevenson [1932]",
+     "text": "Lord Atkin's 'neighbour principle': you must take reasonable care to avoid acts or omissions you can reasonably foresee would injure your neighbour."
+    },
+    {
+     "name": "Caparo Industries v Dickman [1990]",
+     "text": "A duty of care requires foreseeable harm, a relationship of proximity, and that it is fair, just and reasonable to impose a duty."
+    }
+   ],
+   "published": [
+    {
+     "text": "The phrase \"duty of care\" is, at best, too vague and, at worst, ethically dangerous. The nature and scope of the duty need to be determined, and conflicting duties must be recognized and acknowledged. Duty of care is neither fixed nor absolute but heavily dependent on context.",
+     "cite": "Sokol, D. K. (2006) Emerging Infectious Diseases",
+     "url": "https://doi.org/10.3201/eid1208.060360",
+     "licence": "CC BY"
+    },
+    {
+     "text": "Every profession has peculiar risks and liabilities attaching it. The legal profession and indeed the advocate is not exempt from the prescribed duty of care in his relationship with his clients.",
+     "cite": "Gasiokwu, P. I. & Ehirim, U. G. (2025) Yuridika",
+     "url": "https://doi.org/10.20473/ydk.v40i3.50333",
+     "licence": "CC BY"
+    },
+    {
+     "text": "Medical negligence, a critical intersection of ethical obligations and legal standards, is an evolving concern in Nepal’s medico-legal landscape. This article explores the concept of duty of care, which is fundamental to medical negligence, and emphasizes the need for a robust legal framework to ensure justice for both the patients and the healthcare professionals.",
+     "cite": "Shrestha, K. et al. (2025) Journal of Nepal Medical Association",
+     "url": "https://doi.org/10.31729/jnma.9171",
+     "licence": "CC BY"
+    }
+   ]
+  },
+  {
+   "id": "breach-of-duty",
+   "level": 2,
+   "title": "Breach of duty: the reasonable person",
+   "gloss": "The standard of care the law expects.",
+   "sources": [
+    {
+     "name": "Blyth v Birmingham Waterworks (1856)",
+     "text": "Negligence is failing to do what a reasonable person would do, or doing what a reasonable person would not do."
+    },
+    {
+     "name": "Bolam v Friern Hospital [1957]",
+     "text": "A professional is not negligent if they acted in line with a responsible body of professional opinion."
+    }
+   ],
+   "published": [
+    {
+     "text": "The standard of the reasonable person or its equivalent, in general, is used in many jurisdictions to determine fault in the form of negligence. Although the standard is predominantly objective it is also subjective in that the subjective attributes of the person against whom the standard applies as well as the subjective circumstances present at the time of the delict or tort lend themselves to an objective-subjective application.",
+     "cite": "Ahmed, R. (2021) Potchefstroom Electronic Law Journal",
+     "url": "https://doi.org/10.17159/1727-3781/2021/v24i0a8631",
+     "licence": "CC BY"
+    }
+   ]
+  },
+  {
+   "id": "causation-but-for",
+   "level": 3,
+   "title": "Causation: the 'but for' test",
+   "gloss": "Whether the defendant's breach actually caused the harm.",
+   "sources": [
+    {
+     "name": "Barnett v Chelsea and Kensington HMC [1969]",
+     "text": "A hospital negligently failed to examine a patient, but he would have died of arsenic poisoning anyway, so the hospital was not liable."
+    },
+    {
+     "name": "Fairchild v Glenhaven [2002]",
+     "text": "In some cases of disease caused by asbestos, the House of Lords relaxed the 'but for' test because the exact cause could not be proved."
+    }
+   ],
+   "published": []
+  },
+  {
+   "id": "remoteness",
+   "level": 3,
+   "title": "Remoteness of damage",
+   "gloss": "Which consequences of a breach a defendant must pay for.",
+   "sources": [
+    {
+     "name": "The Wagon Mound (No 1) [1961]",
+     "text": "A defendant is liable only for damage of a kind that was reasonably foreseeable."
+    },
+    {
+     "name": "Hughes v Lord Advocate [1963]",
+     "text": "If the type of harm was foreseeable, the exact way it happened need not have been."
+    }
+   ],
+   "published": []
+  },
+  {
+   "id": "actus-reus",
+   "level": 3,
+   "title": "Actus reus",
+   "gloss": "The physical element of a crime.",
+   "sources": [
+    {
+     "name": "R v Pittwood (1902)",
+     "text": "A railway gatekeeper who failed to close the gate was liable for an omission because he had a contractual duty to act."
+    },
+    {
+     "name": "R v Miller [1983]",
+     "text": "A person who accidentally creates a dangerous situation has a duty to act to limit the danger."
+    }
+   ],
+   "published": [
+    {
+     "text": "Criminal responsibility refers to a person’s ability to understand his action, behavior at the time a crime is committed, what a person is thinking when he commits a crime or the expected result when a crime is committed. Crime is defined in terms of an act or omission (actus reus) and a mental state (mens rea).",
+     "cite": "Zejneli, R. & Arifi, B. (2022) SEEU Review",
+     "url": "https://doi.org/10.2478/seeur-2022-0092",
+     "licence": "CC BY"
+    },
+    {
+     "text": "Throughout the history of the criminal law, in every Anglo-Saxon jurisdiction, there were two elements of an attempt to commit crime – an intention (mens rea) and an act (actus reus). No act is indictable as an attempt, unless it is a step toward the execution of the criminal purpose and is an act directly approximating or immediately connected with the commission of the offense that the person has in mind.",
+     "cite": "Slavković, V. (2015) Strani pravni život",
+     "url": "https://stranipravnizivot.rs/index.php/SPZ/article/view/192",
+     "licence": "CC BY"
+    },
+    {
+     "text": "The correspondence requirement is a fundamental doctrinal principle in Anglo-American criminal law. It maintains that, in general, a particular relation between mens rea and actus reus is necessary for liability. Yet the nature of this relation is contested.",
+     "cite": "Sugarman, E. (2025) Free & Equal",
+     "url": "https://doi.org/10.16995/fe.17735",
+     "licence": "CC BY"
+    }
+   ]
+  },
+  {
+   "id": "mens-rea",
+   "level": 3,
+   "title": "Mens rea",
+   "gloss": "The mental element of a crime.",
+   "sources": [
+    {
+     "name": "R v Woollin [1998]",
+     "text": "A jury may find intention if death or serious harm was a virtual certainty and the defendant appreciated this."
+    },
+    {
+     "name": "R v G [2003]",
+     "text": "Recklessness is subjective: the defendant must have been aware of a risk and it was unreasonable to take it."
+    }
+   ],
+   "published": [
+    {
+     "text": "In criminal law the term “fault” is used in two different meanings: a general meaning that is the mens rea and the mental relationship between the criminal and the crime, and a specific meaning that is carelessness and recklessness in which fault is used versus the criminal intention.",
+     "cite": "Alavi, S. H. (2016) Studies of Islamic Jurisprudence and Basics of Law",
+     "url": "http://fvh.journals.miu.ac.ir/article_1596_5e0249221ebbea7bf4890493a65af8e2.pdf",
+     "licence": "CC BY"
+    },
+    {
+     "text": "Mens Rea is a figure of Criminal Law which is very difficult to determine, especially if it is intended to appreciate the intention that a person has while commiting a crime, as well as the difference between intent and guilt is not clear in many cases. For that reason, the author of this article explains different theories that aim to determine when intent exists.",
+     "cite": "Sánchez Málaga Carrillo, A. (2015) Thēmis",
+     "url": "http://revistas.pucp.edu.pe/index.php/themis/article/view/15582",
+     "licence": "CC BY"
+    },
+    {
+     "text": "The overall impact of the acts of corruption according to criminology science, certainly can happen due to two things, namely the first due to the intent or in the science of law is referred to as the evil inner attitude (Mens Rea), and the second because of an opportunity to do evil deeds (Actus Reus). Actus Reus and Mens Rea are an essential element of a crime.",
+     "cite": "Ansori, A. (2015) Rechtsidee: Law Journal",
+     "url": "https://doi.org/10.21070/jihr.v2i2.83",
+     "licence": "CC BY"
+    }
+   ]
+  },
+  {
+   "id": "strict-liability",
+   "level": 3,
+   "title": "Strict liability offences",
+   "gloss": "Crimes that do not require proof of a mental element.",
+   "sources": [
+    {
+     "name": "Sweet v Parsley [1970]",
+     "text": "Courts presume that a criminal offence requires mens rea unless Parliament clearly shows otherwise."
+    },
+    {
+     "name": "Gammon v Attorney-General of Hong Kong [1985]",
+     "text": "The presumption can be displaced, especially for regulatory offences concerning public safety."
+    }
+   ],
+   "published": [
+    {
+     "text": "The construction of strict liability has been for years one of the most controversial concepts in the field of substantive criminal law in common law countries.",
+     "cite": "Lewna, A. (2023) Studia Iuridica Lublinensia",
+     "url": "https://doi.org/10.17951/sil.2023.32.2.203-223",
+     "licence": "CC BY"
+    },
+    {
+     "text": "Strict liability has gained recognition in Indonesian law, particularly following Indonesia's ratification of several international conventions in the late 1990s. The Indonesian tort law system often contrasts strict liability with fault-based liability.",
+     "cite": "Irma, R. (2025) E3S Web of Conferences",
+     "url": "https://doi.org/10.1051/e3sconf/202562202006",
+     "licence": "CC BY"
+    },
+    {
+     "text": "In Indonesia, Consumer Protection Law is based on the principles that apply both for the consumer and the producer. Our study finds that even though there are big opportunities for the change of liability based on fault principle into strict liability, the obstacles are found to be prominent.",
+     "cite": "Yuanitasari, D. et al. (2023) Cogent Social Sciences",
+     "url": "https://doi.org/10.1080/23311886.2023.2246748",
+     "licence": "CC BY"
+    }
+   ]
+  },
+  {
+   "id": "vicarious-liability",
+   "level": 3,
+   "title": "Vicarious liability",
+   "gloss": "When an employer is liable for an employee's wrongdoing.",
+   "sources": [
+    {
+     "name": "Employers' liability",
+     "text": "An employer can be liable for torts committed by employees in the course of their employment."
+    },
+    {
+     "name": "Lister v Hesley Hall [2001]",
+     "text": "The House of Lords asked whether there was a close connection between the wrongdoing and the employment."
+    }
+   ],
+   "published": [
+    {
+     "text": "Vicarious liability has been introduced in Scottish environmental law to strengthen the fight against wildlife crime, in particular against birds of prey. Accordingly, landowners can now incur liability for wildlife crime perpetrated by the landowners’ employees.",
+     "cite": "Knobel, J. C. (2023) De Jure",
+     "url": "https://doi.org/10.17159/2225-7160/2023/v56a5",
+     "licence": "CC BY"
+    },
+    {
+     "text": "A person whose privacy has been infringed upon through the unlawful, culpable processing of his or her personal information can sue the infringer's employer based on vicarious liability or institute action based on the Protection of Personal Information Act 4 of 2013 (POPI).",
+     "cite": "Millard, D. & Bascerano, E. G. (2016) Potchefstroom Electronic Law Journal",
+     "url": "https://doi.org/10.17159/1727-3781/2016/v19i0a555",
+     "licence": "CC BY"
+    },
+    {
+     "text": "The article discusses the concept of vicarious liability in the area of competition law. It argues that this concept is to some extent embedded in the concept of the undertaking under competition law with the consequence that parent companies – under certain conditions – can be held liable for competition law infringements committed by subsidiaries.",
+     "cite": "Ulfbeck, V. (2019) Market and Competition Law Review",
+     "url": "https://doi.org/10.7559/mclawreview.2019.2361",
+     "licence": "CC BY"
+    }
+   ]
+  },
+  {
+   "id": "statutory-interpretation",
+   "level": 3,
+   "title": "Statutory interpretation",
+   "gloss": "How judges work out what Acts of Parliament mean.",
+   "sources": [
+    {
+     "name": "Whiteley v Chappell (1868)",
+     "text": "Under the literal rule, a man who voted in a dead person's name had not impersonated a 'person entitled to vote'."
+    },
+    {
+     "name": "Pepper v Hart [1993]",
+     "text": "Where legislation is ambiguous, courts may look at what ministers said in Parliament (Hansard)."
+    }
+   ],
+   "published": []
+  },
+  {
+   "id": "parliamentary-sovereignty",
+   "level": 4,
+   "title": "Parliamentary sovereignty",
+   "gloss": "Parliament can make or unmake any law.",
+   "sources": [
+    {
+     "name": "Dicey (1885)",
+     "text": "Parliament has the right to make or unmake any law, and no person or body can override its legislation."
+    },
+    {
+     "name": "R (Miller) v Secretary of State [2017]",
+     "text": "The UK Supreme Court held that an Act of Parliament, not the government alone, was needed to start leaving the EU."
+    }
+   ],
+   "published": [
+    {
+     "text": "Parliamentary sovereignty, meaning that the validity of Acts of Parliament cannot be challenged in the courts, has long been a core principle of the uncodified British Constitution. Much of the political controversy in the 1960s and ’70s about UK membership of the European Communities focused on the transfer of law-making functions to the EC Commission and the Council of Ministers.",
+     "cite": "Drewry, G. (2007) Utrecht Law Review",
+     "url": "https://doi.org/10.18352/ulr.49",
+     "licence": "CC BY"
+    },
+    {
+     "text": "The author analyses some of the effects of the 1998 Human Rights Act upon the constitutional system of the United Kingdom. Namely, the passing of this Act gave rise to a discussion of its impact upon the principle of Parliamentary sovereignty. Also, it has been frequently asked if this Act introduces a certain form of judicial review.",
+     "cite": "Vranjanac, D. (2014) Pravni Zapisi",
+     "url": "https://scindeks-clanci.ceon.rs/data/pdf/2217-2815/2014/2217-28151401081V.pdf",
+     "licence": "CC BY"
+    },
+    {
+     "text": "South Africa’s democratic transformation from authoritarian rule to a constitutional democracy was a dramatic legal revolution that signalled the end of parliamentary sovereignty and its replacement by a supreme constitution.",
+     "cite": "Labuschagne, P. (2012) Acta Academica",
+     "url": "https://doi.org/10.38140/aa.v44i1.1340",
+     "licence": "CC BY"
+    }
+   ]
+  },
+  {
+   "id": "judicial-review",
+   "level": 4,
+   "title": "Judicial review",
+   "gloss": "Courts checking whether public bodies acted lawfully.",
+   "sources": [
+    {
+     "name": "CCSU v Minister for the Civil Service [1985]",
+     "text": "Lord Diplock named three grounds of review: illegality, irrationality and procedural impropriety."
+    },
+    {
+     "name": "Associated Provincial Picture Houses v Wednesbury [1948]",
+     "text": "A decision can be quashed if it is so unreasonable that no reasonable authority could have made it."
+    }
+   ],
+   "published": []
+  },
+  {
+   "id": "misrepresentation",
+   "level": 4,
+   "title": "Misrepresentation",
+   "gloss": "A false statement that leads someone into a contract.",
+   "sources": [
+    {
+     "name": "Misrepresentation Act 1967",
+     "text": "A person misled into a contract by a false statement of fact may be able to end the contract or claim damages."
+    },
+    {
+     "name": "Bisset v Wilkinson [1927]",
+     "text": "An honest statement of opinion is not a statement of fact."
+    }
+   ],
+   "published": []
+  },
+  {
+   "id": "frustration",
+   "level": 4,
+   "title": "Frustration of contract",
+   "gloss": "When events make a contract impossible or radically different.",
+   "sources": [
+    {
+     "name": "Taylor v Caldwell (1863)",
+     "text": "A contract to hire a music hall ended when the hall burned down before the concerts."
+    },
+    {
+     "name": "Davis Contractors v Fareham UDC [1956]",
+     "text": "Extra cost or hardship is not enough: performance must become radically different from what was agreed."
+    }
+   ],
+   "published": []
+  },
+  {
+   "id": "contributory-negligence",
+   "level": 4,
+   "title": "Contributory negligence",
+   "gloss": "When the claimant is partly to blame for their own harm.",
+   "sources": [
+    {
+     "name": "Law Reform (Contributory Negligence) Act 1945",
+     "text": "Damages may be reduced by as much as the court thinks just and equitable."
+    },
+    {
+     "name": "Froom v Butcher [1976]",
+     "text": "A car passenger who did not wear a seatbelt had their damages reduced, usually by 25% or 15%."
+    }
+   ],
+   "published": [
+    {
+     "text": "The injured party’s own conduct which has contributed to the damage that he has suffered has been a bar to the recovery of damages for centuries in the common law tradition.",
+     "cite": "van Dongen, E. G. D. & Verdam, H. P. (2016) Utrecht Law Review",
+     "url": "https://doi.org/10.18352/ulr.326",
+     "licence": "CC BY"
+    },
+    {
+     "text": "The field of Delict (Tort) is a noteworthy exception to widespread, evolving child rights-based norms across Scottish Law, for there has been little change in the treatment of children in Delict in Scotland in over a century.",
+     "cite": "Barnes Macfarlane, L.-A. (2023) De Jure",
+     "url": "https://www.dejure.up.ac.za/barnes-macfarlane-l",
+     "licence": "CC BY"
+    }
+   ]
+  },
+  {
+   "id": "self-defence",
+   "level": 4,
+   "title": "Self-defence",
+   "gloss": "Using force to protect yourself or others.",
+   "sources": [
+    {
+     "name": "Criminal Justice and Immigration Act 2008, s 76",
+     "text": "The force used must be reasonable in the circumstances as the defendant believed them to be."
+    },
+    {
+     "name": "Palmer v The Queen [1971]",
+     "text": "A person defending themselves cannot be expected to 'weigh to a nicety' the exact force needed."
+    }
+   ],
+   "published": []
+  },
+  {
+   "id": "proportionality",
+   "level": 5,
+   "title": "Proportionality in human rights law",
+   "gloss": "How courts decide whether limiting a right is justified.",
+   "sources": [
+    {
+     "name": "European Convention on Human Rights",
+     "text": "Many rights, such as privacy and free expression, may be limited only where 'necessary in a democratic society'."
+    },
+    {
+     "name": "Bank Mellat v HM Treasury (No 2) [2013]",
+     "text": "The UK Supreme Court set out four questions: a legitimate aim, a rational connection, no less intrusive measure, and a fair balance."
+    }
+   ],
+   "published": [
+    {
+     "text": "The principle of proportionality refers to the criteria for fair and optimal balancing of interests. It is widely applied to international disputes and has gained institutional and scholarly acceptance in the field of international law.",
+     "cite": "Ucaryilmaz, T. (2021) Utrecht Journal of International and European Law",
+     "url": "https://doi.org/10.5334/ujiel.529",
+     "licence": "CC BY"
+    },
+    {
+     "text": "\"Proportionality\" is a contemporary heavy-weight concept which has been described as an element of a globalised international grammar and as a foundational element of global constitutionalism.",
+     "cite": "Rautenbach, I. M. (2014) Potchefstroom Electronic Law Journal",
+     "url": "https://doi.org/10.4314/pelj.v17i6.01",
+     "licence": "CC BY"
+    },
+    {
+     "text": "Proportionality reasoning is an established form of legal argumentation under international human rights law, employed by the European Court of Human Rights and the United Nations (UN) human rights treaty bodies alike. However, relatively little has been written about its precise role and content in relation to equality norms.",
+     "cite": "Nilsson, A. (2020) Oslo Law Review",
+     "url": "https://doi.org/10.18261/ISSN.2387-3299-2020-03-01",
+     "licence": "CC BY"
+    },
+    {
+     "text": "The principle of proportionality in tax law as an EU and constitutional standard may play an important role in the interpretation of tax law. The principle of proportionality is associated with moderation of the activities of public authorities and minimization of their interference in the sphere of rights and freedoms.",
+     "cite": "Mudrecki, A. (2018) Public Governance, Administration and Finances Law Review",
+     "url": "https://doi.org/10.53116/pgaflr.2018.1.5",
+     "licence": "CC BY"
+    }
+   ]
+  },
+  {
+   "id": "freedom-of-expression",
+   "level": 5,
+   "title": "Freedom of expression",
+   "gloss": "The right to hold and share opinions and information.",
+   "sources": [
+    {
+     "name": "Article 10 ECHR",
+     "text": "Everyone has the right to freedom of expression, subject to restrictions necessary in a democratic society."
+    },
+    {
+     "name": "Handyside v United Kingdom (1976)",
+     "text": "The European Court of Human Rights held that the right protects ideas that 'offend, shock or disturb'."
+    }
+   ],
+   "published": [
+    {
+     "text": "The paper analyzes the relationship between freedom of expression and the right to respect for honour and reputation. It was pointed out the importance that is given to freedom of expression nowadays, and it was especially considered the practice of the European Court of Human Rights.",
+     "cite": "Ilic, G. (2021) Srpska Politička Misao",
+     "url": "https://doi.org/10.22182/spm.7042020.13",
+     "licence": "CC BY"
+    },
+    {
+     "text": "Even though hate speech is an extreme form of intolerance, which contributes to hate crime, the assessment of this particular behavior and its expressions is often problematic, because hate speech is difficult to define and even more difficult to investigate and punish.",
+     "cite": "Kapelańska-Pręgowska, J. & Pucelj, M. (2023) Laws",
+     "url": "https://doi.org/10.3390/laws12040064",
+     "licence": "CC BY"
+    },
+    {
+     "text": "Some people sometimes consider social media as a tool for self-actualization, a place to work, and a place for expression. The right to freedom of expression is a fundamental human right guaranteed and has a strong meaning.",
+     "cite": "Fernando, Z. J. et al. (2022) Cogent Social Sciences",
+     "url": "https://doi.org/10.1080/23311886.2022.2103944",
+     "licence": "CC BY"
+    }
+   ]
+  },
+  {
+   "id": "legitimate-expectation",
+   "level": 5,
+   "title": "Legitimate expectation",
+   "gloss": "When a public body's promise can bind it.",
+   "sources": [
+    {
+     "name": "R v North and East Devon HA, ex p Coughlan [2001]",
+     "text": "A promise to residents of a 'home for life' created an expectation the court enforced."
+    },
+    {
+     "name": "CCSU v Minister for the Civil Service [1985]",
+     "text": "An established practice of consultation can create a legitimate expectation of being consulted."
+    }
+   ],
+   "published": [
+    {
+     "text": "The doctrine of legitimate expectation is well-established in South African administrative law. The doctrine has two pillars: a procedural legitimate expectation focuses on the procedure that a public authority follows before deciding, and a substantive legitimate expectation focuses on the actual decision that a public authority makes.",
+     "cite": "Peach, V. (2024) Turf Law Journal",
+     "url": "https://doi.org/10.62726/tlj.v4.37",
+     "licence": "CC BY"
+    },
+    {
+     "text": "Legitimate expectation is one of the basic procedural principles of the general administrative procedure codifications of many European countries. Having its foundation in Kantian philosophy, it was incorporated into the law of the European Union through the principle of legal certainty and the dominant influence of German legal theory.",
+     "cite": "Romić, M. (2024) Zbornik Radova: Pravni Fakultet u Novom Sadu",
+     "url": "https://doi.org/10.5937/zrpfns58-54127",
+     "licence": "CC BY"
+    },
+    {
+     "text": "Both the doctrines of non-retroactivity and legitimate expectation find their normative foundation on the idea that legal norms and administrative decisions should be stable and predictable, thus allowing individual planning.",
+     "cite": "Phillips Letelier, J. (2023) Revista de Derecho Público",
+     "url": "https://doi.org/10.37417/RPD/vol_7_2023_1259",
+     "licence": "CC BY"
+    }
+   ]
+  },
+  {
+   "id": "trusts",
+   "level": 5,
+   "title": "Trusts",
+   "gloss": "Property held by one person for the benefit of another.",
+   "sources": [
+    {
+     "name": "Knight v Knight (1840)",
+     "text": "A valid trust needs three certainties: of intention, of subject matter and of objects (the beneficiaries)."
+    },
+    {
+     "name": "Saunders v Vautier (1841)",
+     "text": "Adult beneficiaries who together are entitled to all the property can end the trust."
+    }
+   ],
+   "published": [
+    {
+     "text": "In the history of law, the English institution of the trust is one of the most original institutions of the private law. A jurist who studies and deals with legal systems based on the traditions of Roman law applies the principle of the numerus clausus of property rights. Therefore, in the theory of civil law, the Anglo-Saxon institution of the trust with split ownership structure appears to be an alien concept.",
+     "cite": "Sándor, I. (2022) Journal on European History of Law",
+     "url": "https://doi.org/10.66847/jehl.v7i2.966",
+     "licence": "CC BY"
+    },
+    {
+     "text": "“Trust” is a versatile instrument which is suitable for a great variety of purposes. Many scholars believe, that the original form of this institution appeared in common law, while in the 20th century the process of globalization stipulated the “internationalization” of the trust mechanism.",
+     "cite": "Gvelesiani, I. (2016) CES Working Papers",
+     "url": "http://www.ceswp.uaic.ro/articles/CESWP2016_VIII1_GVE.pdf",
+     "licence": "CC BY"
+    }
+   ]
+  },
+  {
+   "id": "unjust-enrichment",
+   "level": 5,
+   "title": "Unjust enrichment",
+   "gloss": "Giving back a benefit received at someone else's expense.",
+   "sources": [
+    {
+     "name": "Lipkin Gorman v Karpnale [1991]",
+     "text": "A gambling club had to repay money a solicitor stole from his firm and gambled there."
+    },
+    {
+     "name": "Benedetti v Sawiris [2013]",
+     "text": "The UK Supreme Court asked four questions: was the defendant enriched, at the claimant's expense, was it unjust, and are there defences?"
+    }
+   ],
+   "published": [
+    {
+     "text": "Restitutionary remedies in international law have been based on the notions of unjust enrichment. There has, however, been a certain amount of scepticism in importing remedies based on restitutive principles into international investment law.",
+     "cite": "Maitra, C. (2024) Utrecht Law Review",
+     "url": "https://doi.org/10.36633/ulr.945",
+     "licence": "CC BY"
+    },
+    {
+     "text": "The article is dealing with centuries` long development of condiction as one of the most efficient legal remedies for unjust enrichment. Condiction is derived, like many other institutes, from Roman law.",
+     "cite": "Cvetković-Đorđević, V. (2013) Strani pravni život",
+     "url": "https://stranipravnizivot.rs/index.php/SPZ/article/view/324",
+     "licence": "CC BY"
+    }
+   ]
+  },
+  {
+   "id": "sources-of-international-law",
+   "level": 5,
+   "title": "Sources of international law",
+   "gloss": "Where the rules binding states come from.",
+   "sources": [
+    {
+     "name": "Statute of the ICJ, Article 38(1)",
+     "text": "The International Court of Justice applies treaties, international custom, general principles of law, and judicial decisions and scholarly writing."
+    },
+    {
+     "name": "UN Charter, Article 2(1)",
+     "text": "The United Nations is based on the sovereign equality of all its members."
+    }
+   ],
+   "published": [
+    {
+     "text": "Article 21 of the Rome Statute, in defining the applicable sources of law for the International Criminal Court (ICC), breaks with the practice of the ad hoc tribunals by treating customary international law as only a secondary authority. Nonetheless, customary international law still has an acknowledged role in ICC jurisprudence in filling lacunae in the Rome Statute and aiding in its interpretation.",
+     "cite": "Pocar, F. (2018) AJIL Unbound",
+     "url": "https://doi.org/10.1017/aju.2018.55",
+     "licence": "CC BY"
+    },
+    {
+     "text": "The prohibition of the use of force is a valid norm of customary international law and is fixed in the Charter of the United Nations. Any specific use of force can be lawful only if it is based on exceptions of this rule (action of self-defence under the Article 51 or action under specific authorization by the Security Council under Chapter VII).",
+     "cite": "Upeniece, V. (2016) SHS Web of Conferences",
+     "url": "https://doi.org/10.1051/shsconf/20163000009",
+     "licence": "CC BY"
+    }
+   ]
+  }
+ ]
+}

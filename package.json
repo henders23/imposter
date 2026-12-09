@@ -1,0 +1,19 @@
+{
+  "name": "imposter",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A classroom writing game: students write short academic texts at the same time, then guess which texts in a line-up were written by classmates and which were published.",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test test/*.test.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.19.0",
+    "ws": "^8.23.2"
+  }
+}

@@ -1,0 +1,7 @@
+[
+  { "id": "law", "name": "Law" },
+  { "id": "economics", "name": "Economics" },
+  { "id": "physics", "name": "Physics" },
+  { "id": "mathematics", "name": "Mathematics" },
+  { "id": "biomedical", "name": "Biomedical sciences" }
+]
